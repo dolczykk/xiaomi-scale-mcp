@@ -6,6 +6,12 @@
 [![Model Context Protocol](https://img.shields.io/badge/MCP-Streamable_HTTP-6b46c1)](https://modelcontextprotocol.io/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
+<p align="center">
+  <img src="img/workflow.png" alt="An n8n workflow combining Xiaomi Scale, Fitbit, Garmin, Airtable, an AI agent, and Telegram" width="100%">
+</p>
+
+*Example n8n workflow built with the Xiaomi Scale MCP server*
+
 An authenticated [MCP](https://modelcontextprotocol.io/) server for reading Xiaomi scale profiles and body-composition measurements from Xiaomi Home API. It exposes a Streamable HTTP endpoint, keeps Xiaomi credentials in the operating-system credential store, and caches measurements locally to reduce upstream requests.
 
 > This is an independent project and is not affiliated with, endorsed by, or supported by Xiaomi.
@@ -102,6 +108,10 @@ Keep the server bound to localhost unless you explicitly understand the network 
 ## Configure an AI agent
 
 Connect Codex, Claude Code, VS Code, or another compatible MCP client using the [MCP configuration guide](docs/mcp-configuration.md). It provides token-safe setup steps for each client and the shared Streamable HTTP connection details.
+
+## Example: n8n workflow
+
+This example combines Xiaomi Scale, Fitbit, and Garmin data in n8n, uses an AI agent to summarize daily metrics, saves the results to Airtable, and sends a Telegram message.
 
 ## MCP tools
 
