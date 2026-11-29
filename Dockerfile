@@ -1,4 +1,4 @@
-FROM rust:1.97-bullseye AS builder
+FROM rust:1.100-bookworm AS builder
 
 WORKDIR /src
 
@@ -9,7 +9,7 @@ COPY Cargo.lock Cargo.lock
 
 RUN cargo build -r --package xiaomi_scale_mcp --target-dir=/app/target
 
-FROM debian:bullseye-slim AS runtime
+FROM debian:bookworm-slim AS runtime
 
 RUN apt-get update \
     && apt-get install -y --no-install-recommends ca-certificates \
